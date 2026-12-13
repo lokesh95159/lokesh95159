@@ -1,0 +1,6 @@
+Current revision checks:
+- README and website: Professional DNA immediately after contribution analytics.
+- HTML: single shared research panel, four publication rows, nine project rows; Deshvandan and carousel absent from rendered source.
+- Navigation links and local HTML resources checked; original DNA source matches displayed code and executes.
+- All SVG assets XML parsed; app JavaScript and React JSX syntax checked.
+- Actual React dependency installation/build, WebGL GPU effects, public deployment and live analytics not verified here. GitHub Actions must install/build the React components; static preview remains labeled until built. No invented analytics values.
