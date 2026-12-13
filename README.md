@@ -25,7 +25,9 @@
 <div align="center">
 <img width="100%" src="assets/github-analytics.svg" alt="Animated analytics section"/>
 
-<a href="https://github.com/lokesh95159?tab=overview"><img width="100%" src="assets/contribution-dashboard.svg" alt="GitHub contribution dashboard — updated by GitHub Actions"/></a>
+
+<a href="https://github.com/lokesh95159?tab=overview"><img width="100%" src="https://raw.githubusercontent.com/lokesh95159/lokesh95159/main/assets/contribution-dashboard.svg?v=lifetime2026" alt="GitHub Lifetime Contribution Intelligence"/></a>
+
 
 <a href="https://github.com/lokesh95159?tab=followers"><img src="https://img.shields.io/github/followers/lokesh95159?style=for-the-badge&label=Followers&color=7C3AED&logo=github" alt="Followers"/></a>
 <a href="https://github.com/lokesh95159?tab=repositories"><img src="https://img.shields.io/github/stars/lokesh95159?affiliations=OWNER&style=for-the-badge&label=Stars&color=F59E0B&logo=github" alt="Repository stars"/></a>
