@@ -226,5 +226,3 @@ Learn · Research · Innovate · Inspire
 <img width="100%" src="assets/philosophy.svg" alt="Animated philosophy footer"/>
 </div>
 
-
-> Interactive portfolio: the GitHub Pages edition uses the supplied React Bits MagicBento JS-CSS component with its Classic dark settings. GitHub README itself does not execute React.
