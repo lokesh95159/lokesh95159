@@ -54,7 +54,7 @@
                   font-family="system-ui,Segoe UI,sans-serif"
                   font-size="13"
                   font-weight="400"
-                  fill="#a7b5d0">2022-09-12 — 2026-12-20 UTC | Lifetime GitHub activity</text>
+                  fill="#a7b5d0">2022-09-12 — 2026-12-21 UTC | Lifetime GitHub activity</text>
             
             <rect x="25"
                   y="92"
@@ -411,19 +411,6 @@
                   font-weight="700"
                   fill="#e2e8f0">CONTRIBUTION CALENDAR · LAST 365 DAYS · 112 contributions</text>
             
-                <rect x="26"
-                      y="349"
-                      width="12"
-                      height="12"
-                      rx="2"
-                      fill="#1e293b">
-
-                    <title>
-                        2025-12-21: 0 contributions
-                    </title>
-
-                </rect>
-                
                 <rect x="26"
                       y="364"
                       width="12"
@@ -5152,6 +5139,19 @@
 
                     <title>
                         2026-12-20: 0 contributions
+                    </title>
+
+                </rect>
+                
+                <rect x="858"
+                      y="364"
+                      width="12"
+                      height="12"
+                      rx="2"
+                      fill="#1e293b">
+
+                    <title>
+                        2026-12-21: 0 contributions
                     </title>
 
                 </rect>
